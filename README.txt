@@ -1,0 +1,1 @@
+A small project which allows to pick a food, and then displays which food you picked. This project was created while learning from a tutorial. Code was modified and extended.
